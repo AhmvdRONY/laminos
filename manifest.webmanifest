@@ -1,0 +1,26 @@
+{
+  "name": "Laminos",
+  "short_name": "Laminos",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "lang": "ar",
+  "dir": "rtl",
+  "description": "حلول ألمنيوم احترافية للنوافذ والأبواب والمطابخ.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='34' fill='%230f1115'/%3E%3Cpath d='M42 148V44h22v84h50v20H42Zm76 0V44h22v84h10v20h-32Z' fill='%23dce3eb'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='84' fill='%230f1115'/%3E%3Cpath d='M112 396V116h58v222h136v58H112Zm206 0V116h58v222h26v58h-84Z' fill='%23dce3eb'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

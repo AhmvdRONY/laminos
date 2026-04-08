@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Laminos | طلب عرض سعر</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body dir="rtl">
+    <header class="site-header liquid-glass">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">Laminos</a
+        ><button id="menuToggle" class="menu-toggle" aria-label="فتح القائمة">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="mainNav" class="main-nav">
+          <a href="index.html">الرئيسية</a><a href="windows.html">النوافذ</a
+          ><a href="doors.html">الأبواب</a><a href="kitchens.html">المطابخ</a>
+          <div class="nav-more">
+            <button
+              type="button"
+              class="nav-more-toggle"
+              aria-label="قائمة المزيد"
+            >
+              المزيد ▾
+            </button>
+            <div class="nav-more-menu">
+              <a href="quote.html" class="active">طلب عرض سعر</a
+              ><a href="faq.html">الأسئلة</a><a href="privacy.html">الخصوصية</a
+              ><a href="terms.html">الشروط</a><a href="warranty.html">الضمان</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <main class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>طلب عرض سعر</h1>
+          <p>
+            اكتب النوع والمقاس والتفاصيل، وسيتم فتح واتساب برسالة جاهزة مباشرة.
+          </p>
+        </div>
+        <form id="quoteForm" class="quote-form liquid-glass">
+          <label
+            >الاسم<input
+              type="text"
+              name="name"
+              required
+              placeholder="مثال: أحمد" /></label
+          ><label
+            >رقم الهاتف<input
+              type="tel"
+              name="phone"
+              required
+              placeholder="مثال: 01000000000" /></label
+          ><label
+            >النوع<select name="category" required>
+              <option value="">اختر النوع</option>
+              <option>نوافذ</option>
+              <option>أبواب</option>
+              <option>مطابخ</option>
+              <option>واجهات</option>
+            </select></label
+          ><label
+            >المقاس<input
+              type="text"
+              name="size"
+              required
+              placeholder="مثال: 150x220 سم" /></label
+          ><label
+            >اللون المطلوب<input
+              type="text"
+              name="color"
+              placeholder="مثال: أسود مطفي" /></label
+          ><label
+            >الموقع<input
+              type="text"
+              name="location"
+              placeholder="مثال: القاهرة الجديدة" /></label
+          ><label class="full"
+            >تفاصيل إضافية<textarea
+              name="notes"
+              rows="4"
+              placeholder="اكتب أي تفاصيل إضافية"
+            ></textarea></label
+          ><button class="btn btn-whatsapp liquid-glass" type="submit">
+            إرسال الطلب عبر واتساب
+          </button>
+        </form>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>Laminos</h4>
+          <p>حلول ألمنيوم احترافية بمعايير عالمية.</p>
+        </div>
+        <div>
+          <h4>تواصل معنا</h4>
+          <p>الهاتف: +201503773790</p>
+          <p>البريد: sales@laminos.com</p>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Laminos. جميع الحقوق محفوظة.</p>
+    </footer>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
